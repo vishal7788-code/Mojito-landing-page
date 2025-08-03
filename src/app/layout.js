@@ -1,7 +1,8 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { ScrollTrigger,SplitText } from "gsap/all";
 import "./globals.css";
+import gsap from "gsap";
 
-
+gsap.registerPlugin(ScrollTrigger, SplitText);
 
 export const metadata = {
   title: "Mojito-frontend-project",
